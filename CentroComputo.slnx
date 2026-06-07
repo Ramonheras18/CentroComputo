@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CentroComputo.Core/CentroComputo.Core.csproj" />
+  <Project Path="CentroComputo.DATA/CentroComputo.DATA.csproj" />
+  <Project Path="EINCentroComputo.API/EINCentroComputo.API.csproj" Id="56f870a2-86c2-46f3-86cd-6a62a541fc20" />
+</Solution>
